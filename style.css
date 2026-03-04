@@ -1,0 +1,96 @@
+/* ----- POSITIONING CSS ------ */
+nav {
+  position: fixed;
+  background: linear-gradient(90deg, #ffdde1, #ee9ca7);
+  font-size: 1.2rem;
+  width: 100%;
+  top: 0;
+  padding: 1rem;
+  text-align: center;
+  color: white;
+  font-weight: 600;
+}
+
+body {
+  position: relative;
+  width: 100%;
+  min-height: 150vh;
+  padding-top: 80px;
+  background: linear-gradient(to bottom, #fdfbfb, #ebedee);
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  text-align: center;
+  padding: 1rem;
+  background-color: #222;
+  color: white;
+}
+
+/* ----- LAYOUT CSS ------ */
+
+/* MAIN CARD DI TENGAH */
+main {
+  background-color: white;
+  width: 80%;
+  max-width: 900px;
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  margin-bottom: 100px;
+}
+
+/* TYPOGRAPHY */
+main h1 {
+  margin-bottom: 1rem;
+}
+
+main h2 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+main p, 
+main ol {
+  margin-bottom: 1rem;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+th, td {
+  padding: 0.8rem;
+  text-align: left;
+}
+
+th {
+  background-color: #ffdde1;
+}
+
+tr:nth-child(even) {
+  background-color: #f8f9fc;
+}
+
+/* ----- RESPONSIVE CSS ------ */
+/* ----- default tablet ---- */
+@media (min-width: 768px) {
+  main {
+    width: 70%;
+  }
+}
+
+/* ----- default dekstop ---- */
+@media (min-width: 992px) {
+  main {
+    width: 60%;
+  }
+}
